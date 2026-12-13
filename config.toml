@@ -1,0 +1,36 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
+[settings]
+experimental = true
+dotfiles.root = "~/.config/mise/dotfiles"
+
+[tools]
+bat = "latest"
+claude-code = "latest"
+"github:HalFrgrd/flyline" = "latest"
+"github:sinelaw/fresh" = "latest"
+starship = "latest"
+taplo = "latest"
+yazi = "latest"
+zellij = "latest"
+
+[shell_alias]
+cc = "claude"
+fresh = "fresh --simple"
+m = "mise"
+cat = "bat"
+
+[hooks.enter]
+shell = "bash"
+script = '''
+eval "$(starship init bash)"
+enable flyline 2>/dev/null || enable -f "$(mise where github:HalFrgrd/flyline)"/libflyline.so.* flyline
+'''
+
+[dotfiles]
+"~/.config/fresh/config.json" = { mode = "symlink" }
+"~/.config/starship.toml" = { mode = "symlink" }
+"~/.config/zellij/config.kdl" = { mode = "symlink" }
+
+[env]
+EDITOR = "fresh"
