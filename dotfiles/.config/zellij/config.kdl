@@ -502,3 +502,9 @@ ui {
         hide_session_name true
     }
 }
+keybinds preset="unlock-first" unlock="Ctrl a" {
+    normal {
+        // Double tap sends Ctrl a to the program (start of line), then locks
+        bind "Ctrl a" { Write 1; SwitchToMode "Locked"; }
+    }
+}
