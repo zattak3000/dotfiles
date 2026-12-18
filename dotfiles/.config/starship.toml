@@ -27,7 +27,11 @@ $conda\
 $pixi\
 [](fg:color_bg3 bg:color_bg1)\
 $time\
-[ ](fg:color_bg1)\
+[](fg:color_bg1)\
+$fill\
+[](fg:color_bg1)\
+$hostname\
+[](fg:color_bg1)\
 $line_break$character"""
 
 palette = 'gruvbox_dark'
@@ -183,8 +187,17 @@ time_format = "%-I:%M"
 style = "bg:color_bg1"
 format = '[[  $time ](fg:color_fg0 bg:color_bg1)]($style)'
 
+[fill]
+symbol = '-'
+style = "fg:color_bg1"
+
 [line_break]
 disabled = false
+
+[hostname]
+format = "[ $hostname ]($style)"
+ssh_only = false
+style = "bg:color_bg1"
 
 [character]
 disabled = false
