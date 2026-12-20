@@ -502,9 +502,9 @@ ui {
         hide_session_name true
     }
 }
-keybinds preset="unlock-first" unlock="Ctrl a" {
+keybinds preset="unlock-first" unlock="Ctrl Space" {
     normal {
-        // Double tap sends Ctrl a to the program (start of line), then locks
-        bind "Ctrl a" { Write 1; SwitchToMode "Locked"; }
+        // Double tap sends Ctrl Space to the program, then locks
+        bind "Ctrl Space" { SwitchToMode "Locked"; Write 0; }
     }
 }
