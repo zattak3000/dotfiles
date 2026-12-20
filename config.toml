@@ -7,6 +7,7 @@ dotfiles.root = "~/.config/mise/dotfiles"
 [tools]
 bat = "latest"
 claude-code = "latest"
+fzf = "latest"
 "github:HalFrgrd/flyline" = "latest"
 "github:sinelaw/fresh" = "latest"
 starship = "latest"
