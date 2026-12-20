@@ -11,8 +11,10 @@ claude-code = "latest"
 "github:sinelaw/fresh" = "latest"
 starship = "latest"
 taplo = "latest"
+uv = "latest"
 yazi = "latest"
 zellij = "latest"
+zoxide = "latest"
 
 [shell_alias]
 cc = "claude"
