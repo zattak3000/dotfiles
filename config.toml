@@ -30,3 +30,6 @@ cat = "bat"
 
 [env]
 EDITOR = "fresh"
+
+[bootstrap.hooks]
+final = "timedatectl set-timezone America/New_York"
